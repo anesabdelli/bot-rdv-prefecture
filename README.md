@@ -64,3 +64,7 @@ See the deployment steps below to host on Railway for free.
 2. Go to [railway.app](https://railway.app) → New Project → Deploy from GitHub
 3. Add environment variables in the Railway dashboard
 4. Done — the bot runs 24/7
+
+## Ressources similaires
+
+- [Perfecture](https://perfecture.fr) : alertes quand un créneau de RDV préfecture se libère
